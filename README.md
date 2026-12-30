@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/logo.png" alt="Noktra AI Logo" width="120" />
-  <h1>Noktra AI</h1>
+  <img src="assets/logo.png" alt="Black Carbon Logo" width="120" />
+  <h1>Black Carbon</h1>
   <p><strong>Por Vitor Emanuel (<code>mstervpe</code>)</strong></p>
   <p><strong>IA no celular, com privacidade real, design carbono &amp; titânio, aprovação de tools e citações RAG.</strong></p>
   <p>
@@ -18,7 +18,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/feature-graphic.png" alt="Noktra AI Banner" width="100%" />
+  <img src="assets/feature-graphic.png" alt="Black Carbon Banner" width="100%" />
 </p>
 
 > **Criado e mantido por:** **Vitor Emanuel (`mstervpe`)**  
@@ -81,15 +81,15 @@
 
 ## Perfis de Modelo ("comparável a...")
 
-Os perfis do **Noktra AI** usam nomes claros por faixa de uso, indicando com transparência a classe de modelo a que são comparáveis:
+Os perfis do **Black Carbon** usam nomes claros por faixa de uso, indicando com transparência a classe de modelo a que são comparáveis:
 
 | Nome no App | Classe comparável | Rota | Uso ideal |
 | :--- | :--- | :--- | :--- |
-| **Noktra AI Mini** | Comparável à classe leve 4B (ex.: Qwen 4B) | Local no aparelho | Respostas rápidas, privacidade total e uso offline |
-| **Noktra AI Flash** | Comparável à classe rápida 8B (ex.: Llama 3.1 8B) | Groq Free Tier | Chat ágil, resumo e classificação |
-| **Noktra AI Auto** | Roteamento automático de modelos `:free` | OpenRouter Free | Fallback automático entre rotas gratuitas |
-| **Noktra AI Core** | Comparável à classe 70B (ex.: Llama 3.3 70B) | OpenRouter / Groq | Uso geral, redação e código |
-| **Noktra AI Reasoning** | Comparável à classe de raciocínio (ex.: DeepSeek R1 `:free`) | OpenRouter Free | Análise passo a passo e lógica |
+| **Black Carbon Mini** | Comparável à classe leve 4B (ex.: Qwen 4B) | Local no aparelho | Respostas rápidas, privacidade total e uso offline |
+| **Black Carbon Flash** | Comparável à classe rápida 8B (ex.: Llama 3.1 8B) | Groq Free Tier | Chat ágil, resumo e classificação |
+| **Black Carbon Auto** | Roteamento automático de modelos `:free` | OpenRouter Free | Fallback automático entre rotas gratuitas |
+| **Black Carbon Core** | Comparável à classe 70B (ex.: Llama 3.3 70B) | OpenRouter / Groq | Uso geral, redação e código |
+| **Black Carbon Reasoning** | Comparável à classe de raciocínio (ex.: DeepSeek R1 `:free`) | OpenRouter Free | Análise passo a passo e lógica |
 
 ---
 
@@ -147,4 +147,4 @@ const citations = parseRagCitations(message.content);
 
 **Vitor Emanuel (`mstervpe`)**  
 Site oficial: **[https://noktra-ai.vercel.app](https://noktra-ai.vercel.app)**  
-Repositório: **[https://github.com/vitoremanuelpedroso026-a11y/noktra-ai](https://github.com/vitoremanuelpedroso026-a11y/noktra-ai)**
+Repositório: **[https://github.com/vitoremanuelpedroso026-a11y/black-carbon](https://github.com/vitoremanuelpedroso026-a11y/black-carbon)**
